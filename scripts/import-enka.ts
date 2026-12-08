@@ -32,7 +32,7 @@ const PROP: Record<number, string> = {
 const SUIT: Record<string, string> = {
   "31000": "Woodpecker Electro", "31300": "Freedom Blues", "31600": "Swing Jazz",
   "32600": "Fanged Metal", "32700": "Branch & Blade Song", "33000": "Phaethon's Melody",
-  "34300": "Monument of the Star", "33700": "Bunny in Wonderland",
+  "34300": "Monument of the Star", "34400": "Bloodwing Nocturne", "33700": "Bunny in Wonderland",
   "33100": "Yunkui Tales", "33500": "White Water Ballad", "33900": "Wuthering Salon",
   "33200": "King of the Summit", "32800": "Astral Voice", "33300": "Dawn's Bloom", "32200": "Inferno Metal",
   "32900": "Shadow Harmony", "31800": "Chaos Jazz", "33400": "Moonlight Lullaby", "31200": "Shockstar Disco",

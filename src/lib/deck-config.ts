@@ -108,6 +108,7 @@ export interface SetMeta {
 }
 const SET_CATALOG: Record<string, { color: string; blurb: string }> = {
   "Astral Voice": { color: "#b06bff", blurb: "" },
+  "Bloodwing Nocturne": { color: "#c8324a", blurb: "Energy · CRIT DMG · Sharp" },
   "Branch & Blade Song": { color: "#9a6bff", blurb: "" },
   "Bunny in Wonderland": { color: "#4aa3f0", blurb: "HP · Defense" },
   "Chaos Jazz": { color: "#ff7a3d", blurb: "" },

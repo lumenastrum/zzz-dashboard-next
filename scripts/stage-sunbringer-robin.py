@@ -63,6 +63,7 @@ save(fit(rgba(os.path.join(RIP_A, "IconArmorer.png")), 64), "icons", "type_armor
 # Disc-set art = the game's round Suit<Name> sprites (152x152, same as Thorned Rose's).
 save(rgba(os.path.join(RIP_B, "SuitMonumentoftheStar.png")), "icons", "set_monument_of_the_star.webp", lossless=True)
 save(rgba(os.path.join(RIP_B, "SuitBunnyinWonderland.png")), "icons", "set_bunny_in_wonderland.webp", lossless=True)
+save(rgba(os.path.join(RIP_B, "SuitBloodwingNocturne.png")), "icons", "set_bloodwing_nocturne.webp", lossless=True)  # A.'s Ju Fufu + Trigger
 # Faction crests as the game ships them: IconCampRSC = Roscaelifer, IconCampUnknownRealm = Unknown Realm.
 save(rgba(os.path.join(RIP_B, "IconCampRSC.png")), "icons", "faction_roscaelifer.webp", quality=92, method=6)
 save(rgba(os.path.join(RIP_A, "IconCampUnknownRealm.png")), "icons", "faction_unknown_realm.webp", quality=92, method=6)

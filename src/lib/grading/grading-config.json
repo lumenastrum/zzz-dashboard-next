@@ -319,6 +319,15 @@
         { "label": "Fire Sharp DMG ignores 20% DEF", "kind": "dmg", "stat": "DEF Ignore", "value": 20, "unit": "%", "scope": "combat" }
       ]
     },
+    "Bloodwing Nocturne": {
+      "_comment": "NEW 3.4 (suit 34400). A. runs it on Ju Fufu and Trigger in his Sunbringer team. Text verbatim from the game's text map. The 4pc CRIT DMG is unconditional, so it is on the character screen (sheet), like Monument of the Star's CRIT Rate; the squad Sharp DMG needs a Stun equipper at 50%+ CRIT Rate.",
+      "2pc": [{ "label": "+20% Energy Regen", "kind": "stat", "stat": "Energy Regen", "value": 20, "unit": "%", "scope": "sheet" }],
+      "4pc": [
+        { "label": "+30% CRIT DMG", "kind": "stat", "stat": "CRIT DMG", "value": 30, "unit": "%", "scope": "sheet" },
+        { "label": "+5% Daze", "kind": "buildup", "stat": "Daze", "value": 5, "unit": "%", "scope": "combat" },
+        { "label": "Squad Sharp DMG +8% (Stun equipper at 50%+ CRIT Rate, EX Special or Chain, 25s)", "kind": "dmg", "stat": "Sharp DMG", "value": 8, "unit": "%", "scope": "combat", "cond": true }
+      ]
+    },
     "Bunny in Wonderland": {
       "_comment": "Suit 33700, Robin's set. 4pc verbatim from the game's text map (Defense equippers only). The 2pc has no text key of its own; the game files it under 'Bunny in Wonderland - HP' and shares Yunkui Tales' 'HP +10%' line.",
       "2pc": [{ "label": "+10% HP", "kind": "stat", "stat": "HP", "value": 10, "unit": "%", "scope": "sheet" }],

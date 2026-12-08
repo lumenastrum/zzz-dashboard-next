@@ -1,6 +1,6 @@
 {
  "generated_by": "scripts/assemble-assets.py",
- "count": 389,
+ "count": 390,
  "files": [
   {
    "path": "agents/circle/alice.webp",
@@ -1693,6 +1693,12 @@
    "source": "zzz-dashboard-next/public/assets/icons/set_astral_voice.webp",
    "method": "copy",
    "bytes": 45862
+  },
+  {
+   "path": "icons/set/bloodwing_nocturne.webp",
+   "source": "zzz-dashboard-next/public/assets/icons/set_bloodwing_nocturne.webp",
+   "method": "copy",
+   "bytes": 15578
   },
   {
    "path": "icons/set/branch_blade_song.webp",
