@@ -28,7 +28,7 @@ export const HAS_EMOTE = new Set([
 /** Bangboo slug → display name. `ultrajet` is the asset slug; the in-game name is Ultra Jake. */
 export const BANGBOO_NAME: Record<string, string> = {
   ariel: "Ariel", baddieboo: "Baddieboo", belion: "Belion", biggestfan: "Biggest Fan", msesme: "Ms. Esme",
-  plugboo: "Plugboo", robin: "Robin", sharkboo: "Sharkboo", snap: "Snap", sprout: "Sprout", ultrajet: "Ultra Jake",
+  plugboo: "Plugboo", robin: "Robin", sharkboo: "Sharkboo", sleepwalkerboo: "Sleepwalkerboo", snap: "Snap", sprout: "Sprout", ultrajet: "Ultra Jake",
 };
 
 /** Faction name → crest file stem where a plain slugify doesn't match the ripped file name. */

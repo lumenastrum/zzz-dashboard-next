@@ -102,6 +102,154 @@ export const PERFORMANCE_MAX = 5000;
 // A., buffs + dates from the fandom wiki (icons matched against his result screenshots).
 // Scores/pips/attributes/gimmicks are screenshot-exact. Nothing pending.
 const CYCLES: AssaultCycle[] = [
+  // 12/04 rotation — authored 2026-12-08 from A.'s screenshots: the season card (total, ranking,
+  // medal plate, three room scores) and each room's card with its full Enemy Details text, plus
+  // the buff picker. Named for the headline boss (house rule; A.'s to veto).
+  //
+  // The story: Sunbringer's first rotation. A. pulled her M2 with Dragonfire Mirage and Robin
+  // beside her, and Version 3.4 handed her a room built for it: an Armorer-suited boss, Fire
+  // recommended, a Sharp DMG stack mechanic and Temper in the buff pool. Sunbringer / Ju Fufu /
+  // Robin took the Newborn Chain to 46,578. The Blight trio's Phoenix shape set a new best on the
+  // Blasphemer (57,567, +799 over 10/23's 56,768). Scorched Horizon is the soft room: 30,561 for
+  // the Miyabi core, its lowest there on file. The card explains part of it: Into Flames cuts
+  // CRIT DMG taken 25% a stack until Anomalies strip the stacks, and his Miyabi is crit-built.
+  // 134,706 at 2.14% is the second-best percentile in the book, behind 09/11's 1.75%.
+  //
+  // Sourcing: scores, splits, pips, attributes and card text are screenshot-exact; the three room
+  // scores sum to Best Total. Buff text is the picker's wording. Temper wears the `sharp` icon,
+  // Encircle and Blazing Oblivion both wear `element` (matched against the staged set). Bangboos
+  // are on the room cards. Posters for the Newborn Chain and the Blasphemer are the wiki renders
+  // (see stage-assault.py). Room 1's card was captured one line down, so anything above "Suitable
+  // for Agents with Armorer specialty" is unread; Room 2's has one unread line after the
+  // Performance Points sentence.
+  {
+    id: "da-newbornchain-2026-12",
+    label: "Newborn Chain Rotation",
+    date: "2026-12-04",
+    bestTotal: 134706,
+    rank: "2.14%",
+    medals: { crown: 30, shield: 9 },
+    rooms: [
+      {
+        room: 1,
+        boss: { name: "Newborn Chain - ???", slug: "newbornchain", level: 70 },
+        timeLimit: "03m 00s",
+        recommended: ["Fire"],
+        specialty: "Armorer",
+        resistance: ["Ice"],
+        gimmick:
+          "A Defensive Assist that breaks the boss's enhanced part, or stunning its split clones, grants a stack of Fractured Core (max 2): each raises its Stun DMG Multiplier 10% and gives the squad +15% Sharp DMG. The boss takes 40% less Anomaly DMG.",
+        buff: {
+          name: "Temper",
+          slug: "sharp",
+          desc: "Armorer specialty Agents' DEF +7.5% and Fire DMG +35%. When an Agent triggers a critical hit, Laceration DMG +10% for 5s (repeated triggers reset the duration).",
+        },
+        pips: 3,
+        // Sunbringer's first logged room, on the build seeded the same morning (A · 71.8%).
+        scores: { total: 46578, damage: 41578, performance: 5000 },
+        team: [
+          { slug: "sunbringer", name: "Sunbringer" },
+          { slug: "jufufu", name: "Ju Fufu" },
+          { slug: "robin", name: "Robin" },
+        ],
+        bangboo: { name: "Sleepwalkerboo", slug: "sleepwalkerboo" },
+      },
+      {
+        room: 2,
+        boss: { name: "??? of the Scorched Horizon", slug: "scorchedhorizon", level: 70 },
+        timeLimit: "03m 00s",
+        recommended: ["Wind", "Ice"],
+        specialty: "Anomaly",
+        resistance: ["Physical"],
+        gimmick:
+          "After Gale Scorcher the boss gains 5 stacks of Into Flames: each +10% DMG dealt and -25% CRIT DMG taken. Each Anomaly strips a stack and raises Abloom DMG taken 10% for 15s (max 3). Perf: Impairing it during Gale Scorcher banks 1,250.",
+        buff: {
+          name: "Encircle",
+          slug: "element",
+          desc: "Anomaly specialty Agents' ATK +15%, and their Ice DMG and Ether DMG +30%. Anomaly specialty Agents' Disorder DMG +35% and Abloom DMG +20%.",
+        },
+        pips: 3,
+        // The Miyabi core's lowest Scorched Horizon on file: 33,191 on 07/17 (with Yuzuha's slot
+        // on Astra then too), 30,561 here. Remielle-led trios hold the room's top scores (60,688
+        // on 10/09, 59,721 on 11/20), but this rotation they were needed on the Blasphemer.
+        scores: { total: 30561, damage: 25561, performance: 5000 },
+        team: [
+          { slug: "miyabi", name: "Miyabi" },
+          { slug: "nangongyu", name: "Nangong Yu" },
+          { slug: "astra", name: "Astra Yao" },
+        ],
+        bangboo: { name: "Biggest Fan", slug: "biggestfan" },
+      },
+      {
+        room: 3,
+        boss: { name: "Blasphemer", slug: "blasphemer", level: 70 },
+        timeLimit: "03m 00s",
+        recommended: ["Fire"],
+        specialty: "Anomaly",
+        resistance: ["Ice"],
+        gimmick:
+          "Hits on the boss get +10% Anomaly Buildup Rate; 3 Afterglow Marks (one per Anomaly) put it in Wax Wings for 30s: +30% Attribute Anomaly DMG taken, +5% Daze per Anomaly, no new marks. A Stun enters or resets Wax Wings. Perf: Chain Parry 1,000 each; Spatial Barrier golden-area Defensive Assist 1,500 each (cap 5,000).",
+        buff: {
+          name: "Blazing Oblivion",
+          slug: "element",
+          desc: "Agent Fire DMG +20% and Fire Anomaly Buildup Rate +10%. When an Agent's Attribute Anomaly DMG triggers a critical hit, the whole squad's Attribute Anomaly DMG +20% for 15s (repeated triggers reset the duration).",
+        },
+        pips: 3,
+        // Room best: 57,567 beats 56,768 (10/23) and 54,968 (11/06), all three by this trio.
+        scores: { total: 57567, damage: 52567, performance: 5000 },
+        team: [
+          { slug: "remielledan", name: "Remielle Dan" },
+          { slug: "phoenix", name: "Phoenix" },
+          { slug: "velina", name: "Velina" },
+        ],
+        bangboo: { name: "Ariel", slug: "ariel" },
+      },
+    ],
+    // Adversity — Integrated - Kusarikku, cleared 2026-12-08 at 30,014: fourteen points over the
+    // third star (A.: "BY THE SKIN OF MY TEETH"). He had climbed from 20k to 27k over a few days
+    // and stalled, then posted his builds (this dashboard's tapes) to r/SunbringerMainsZZZ asking
+    // for help. Checking the thread's advice against his live discs showed the wall: Ju Fufu's
+    // Bloodwing Nocturne 4pc only gives the squad its +8% Sharp DMG while the wearer is at 50%+
+    // CRIT Rate, and she sat at 33.8% (he confirmed it in game). Slot 4 went to a CRIT Rate main,
+    // she read 57%, and the clear came within the half hour. Her Tiger's Roar wants ATK (cap
+    // 3,400) but pays out CRIT DMG, which Sunbringer's Sharp DMG does not use, so the ATK he gave
+    // up cost this team nothing.
+    //
+    // Sourcing: the Adversity season card (best total, 18% ranking, crown x8 on its own plate)
+    // and the room card with its full Enemy Details text, plus the result screen (Total Time
+    // 00:03:01; combat record: Sunbringer 2,941 · Ju Fufu 512 · Robin 46). Buff icon matches
+    // Room 1's (Temper, `sharp`). The render is the wiki's own Integrated - Kusarikku cutout.
+    adversity: {
+      bestTotal: 30014,
+      rank: "18%",
+      medals: { crown: 8 },
+      room: {
+        room: 4,
+        label: "Adversity Mode",
+        boss: { name: "Integrated - Kusarikku", slug: "integratedkusarikku", level: 70 },
+        timeLimit: "03m 00s",
+        recommended: ["Fire"],
+        specialty: "Armorer",
+        resistance: [],
+        targets: ADVERSITY_TARGETS,
+        gimmick:
+          "A Defensive Assist against Rift Assault applies a stack of Exposed (a Stun applies 2; max 4, 30s): each raises Laceration DMG taken 5% and squad Sharp DMG 15%. Perf: during Corruptive Barrier, a Defensive Assist that counters Rift Assault and leaves it Impaired banks 1,000; any Rift Assault counter 700; a Shutdown on its Control Skill 2,000 (cap 5,000).",
+        buff: {
+          name: "Temper",
+          slug: "sharp",
+          desc: "Armorer specialty Agents' DEF +7.5% and Fire DMG +35%. When an Agent triggers a critical hit, Laceration DMG +10% for 5s (repeated triggers reset the duration).",
+        },
+        pips: 3,
+        scores: { total: 30014, damage: 25014, performance: 5000 },
+        team: [
+          { slug: "sunbringer", name: "Sunbringer" },
+          { slug: "jufufu", name: "Ju Fufu" },
+          { slug: "robin", name: "Robin" },
+        ],
+        bangboo: { name: "Sleepwalkerboo", slug: "sleepwalkerboo" },
+      },
+    },
+  },
   // 10/23 rotation — authored 2026-10-23 the night it happened, room cards from A.'s
   // screenshots, every run read off his ShadowPlay recordings (result cards + 1 fps HUD crops).
   // Named for the headline boss (house rule; A.'s to veto).
@@ -125,8 +273,8 @@ const CYCLES: AssaultCycle[] = [
   // on screen, so they're omitted.
   //
   // Sourcing: scores/pips exact from the result cards in the recordings. Buff text is the
-  // picker's wording; all three wear the `element` icon (matched against the staged set). No
-  // full-body render staged for the Blasphemer or Discordant Solo (DeckImg self-hides).
+  // picker's wording; all three wear the `element` icon (matched against the staged set). The
+  // Blasphemer and Discordant Solo posters arrived 2026-12-08 (wiki renders, see stage-assault.py).
   {
     id: "da-blasphemer-2026-10",
     label: "Blasphemer Rotation",
@@ -1099,6 +1247,57 @@ export interface AssaultHistoryEntry {
 // "05/28" for one cycle — the screenshot reads 05/08 Unlocked and the cadence + team match
 // confirm it, so 05/08 is canon. Per-cycle score sums verified against Best Total, all five.
 const HISTORY: AssaultHistoryEntry[] = [
+  // 11/20 and 11/06 cycles, authored history-direct 2026-12-08 from A.'s two in-game history cards
+  // (neither was logged live). History screens carry no room specs, buffs, dmg/perf split or
+  // Adversity node, so none are recorded (unknown, not absent). Lineups matched portrait-by-portrait
+  // against the endgame + bangboo asset sheets (pixel match first, eyes second); each cycle's three
+  // room scores sum to its Best Total exactly. Labels follow the house rule: headline = first
+  // target's boss, a repeat headline gets a numeral (Blasphemer also led 10/23).
+  // Receipts: the Blight trio's Phoenix-era shape (Remielle/Phoenix/Velina) took Scorched Horizon
+  // to 59,721 on 11/20, 967 under Remielle/Aria/Velina's 60,688 (10/09), and the Blasphemer to
+  // 54,968 on 11/06, 1,800 under its own 56,768 from 10/23. Infernal Revenant: Cissia/Seed/Astra
+  // 38,006 (11/20) beat the Miyabi core's 34,055 (11/06) and 32,859 (10/09). Kusarikku fell to
+  // 29,299 under the Shungus core, well off its 42,041 there on 10/09 (buffs unknown, so no verdict).
+  {
+    id: "da-infernalrevenant-2026-11", date: "2026-11-20", label: "Infernal Revenant Rotation", score: 127026, rank: "3.50%", pips: 9,
+    targets: [
+      {
+        boss: "Infernal Revenant", score: 38006, pips: 3,
+        team: [{ slug: "cissia", name: "Cissia" }, { slug: "seed", name: "Seed" }, { slug: "astra", name: "Astra Yao" }],
+        bangboo: { name: "Plugboo", slug: "plugboo" },
+      },
+      {
+        boss: "Kusarikku", bossSlug: "kusarikku", score: 29299, pips: 3,
+        team: [{ slug: "yeshunguang", name: "Ye Shunguang" }, { slug: "dialyn", name: "Dialyn" }, { slug: "sunna", name: "Sunna" }],
+        bangboo: { name: "Sprout", slug: "sprout" },
+      },
+      {
+        boss: "??? of the Scorched Horizon", bossSlug: "scorchedhorizon", score: 59721, pips: 3,
+        team: [{ slug: "remielledan", name: "Remielle Dan" }, { slug: "phoenix", name: "Phoenix" }, { slug: "velina", name: "Velina" }],
+        bangboo: { name: "Ultra Jake", slug: "ultrajet" },
+      },
+    ],
+  },
+  {
+    id: "da-blasphemer-ii-2026-11", date: "2026-11-06", label: "Blasphemer Rotation II", score: 128491, rank: "3.53%", pips: 9,
+    targets: [
+      {
+        boss: "Blasphemer", score: 54968, pips: 3,
+        team: [{ slug: "phoenix", name: "Phoenix" }, { slug: "velina", name: "Velina" }, { slug: "remielledan", name: "Remielle Dan" }],
+        bangboo: { name: "Ariel", slug: "ariel" },
+      },
+      {
+        boss: "Infernal Revenant", score: 34055, pips: 3,
+        team: [{ slug: "miyabi", name: "Miyabi" }, { slug: "nangongyu", name: "Nangong Yu" }, { slug: "astra", name: "Astra Yao" }],
+        bangboo: { name: "Biggest Fan", slug: "biggestfan" },
+      },
+      {
+        boss: "Autonomous Assault Unit - Typhon Destroyer", score: 39468, pips: 3,
+        team: [{ slug: "yeshunguang", name: "Ye Shunguang" }, { slug: "dialyn", name: "Dialyn" }, { slug: "sunna", name: "Sunna" }],
+        bangboo: { name: "Sprout", slug: "sprout" },
+      },
+    ],
+  },
   // 10/09 cycle, authored history-direct 2026-10-23 from A.'s two history cards — we forgot to
   // log it live, and history screens carry no room specs, buffs or dmg/perf split, so none are
   // recorded (unknown, not absent). Lineups matched face-by-face against the endgame + bangboo

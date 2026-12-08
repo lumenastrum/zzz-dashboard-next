@@ -33,6 +33,9 @@ BANGBOO = {
     # sprite (the same spec as the rips). NB the sibling `Bangboo_Ariel_Icon.png` is a 142x142
     # CIRCLE CROP — wrong for this slot, it renders edge-to-edge next to full-body neighbours.
     "Ariel_Portrait.png": "ariel",
+    # Sleepwalkerboo — 3.4's new Bangboo (A. ran it with Sunbringer, 12/04 rotation). Straight from
+    # the 2026-12-08 patch rip; identified by the game's own CardBangbooSleepwalkerboo sprite.
+    "BangbooGarageRole49.png": "sleepwalkerboo",
 }
 
 # Full-body enemy renders (transparent, 484x668 — same spec as the Shiyu set) for the room
@@ -68,6 +71,17 @@ ENEMIES = {
     # keep the plain `girtablullu` slug). Both off the wikia CDN, 484x668 native, 2026-09-11.
     "Enemy_Kusarikku.png": "kusarikku",
     "Enemy_Girtablullu_-_Stagnant_Aberrant.png": "girtablullustagnantaberrant",
+    # 12/04 rotation (2026-12-08). The wiki list came through camoufox (api.php allimages), the
+    # files off the wikia CDN by A. (they are WebP bytes whatever the name says, so they're stashed
+    # as .webp). All 484x668 with real alpha. The wiki unmasks two names: "Newborn Chain - ???" is
+    # Nameless Kelim, and the Blasphemer is filed as "Etheric Other - Truvia" (matched by eye to
+    # A.'s room card: the hooded figure with the thorn halo and purple blades).
+    "Enemy_Newborn_Chain_-_Nameless_Kelim.webp": "newbornchain",
+    "Enemy_Etheric_Other_-_Truvia.webp": "blasphemer",
+    "Enemy_Integrated_-_Kusarikku.webp": "integratedkusarikku",
+    "Enemy_Discordant_Solo_-_Vesper.webp": "discordantsolo",
+    "Enemy_Infernal_Revenant.webp": "infernalrevenant",
+    "Enemy_Autonomous_Assault_Unit_-_Typhon_Destroyer.webp": "typhondestroyer",
 }
 
 # In-game target-rail head banners (IconMonster_*, ~180x64 RGBA — the icons the game's own DA
@@ -94,6 +108,11 @@ BOSS_ICONS = {
     "IconMonster_NamelessOne.png": "miasmicfiend",
     "IconMonster_NotoriousPompey.png": "notoriouspompey",  # NOT TyrantPompey (other variant)
     "IconMonster_MentorMevorakh.png": "miasmapriest",
+    # 2026-12-08 patch rip (12/04 rotation). Transgressor = "Newborn Chain - ???" (the purple mask on
+    # A.'s room card; the wiki unmasks it as "Newborn Chain - Nameless Kelim"). The same rip has two
+    # hooded HollowHeretics banners that are NOT mapped: neither matches the Blasphemer's card art
+    # for certain, and the wiki's Infernal Revenant render is an armoured figure, not a hooded one.
+    "IconMonster_Transgressor.png": "newbornchain",
 }
 
 # Mode chrome: the in-game Deadly Assault wordmark (black-on-transparent, ghosted via invert

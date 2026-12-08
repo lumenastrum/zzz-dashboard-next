@@ -1,6 +1,6 @@
 {
  "generated_by": "scripts/assemble-assets.py",
- "count": 390,
+ "count": 397,
  "files": [
   {
    "path": "agents/circle/alice.webp",
@@ -1347,6 +1347,12 @@
    "bytes": 45786
   },
   {
+   "path": "bangboo/sleepwalkerboo.webp",
+   "source": "zzz-dashboard-next/public/assets/bangboo/sleepwalkerboo.webp",
+   "method": "copy",
+   "bytes": 55584
+  },
+  {
    "path": "bangboo/snap.webp",
    "source": "zzz-dashboard-next/public/assets/bangboo/snap.webp",
    "method": "copy",
@@ -1473,6 +1479,12 @@
    "bytes": 120096
   },
   {
+   "path": "enemies/blasphemer.webp",
+   "source": "zzz-dashboard-next/public/assets/enemies/blasphemer.webp",
+   "method": "copy",
+   "bytes": 135416
+  },
+  {
    "path": "enemies/complexcorrupted.webp",
    "source": "zzz-dashboard-next/public/assets/enemies/complexcorrupted.webp",
    "method": "copy",
@@ -1483,6 +1495,12 @@
    "source": "zzz-dashboard-next/public/assets/enemies/covenantguardian.webp",
    "method": "copy",
    "bytes": 159614
+  },
+  {
+   "path": "enemies/discordantsolo.webp",
+   "source": "zzz-dashboard-next/public/assets/enemies/discordantsolo.webp",
+   "method": "copy",
+   "bytes": 114964
   },
   {
    "path": "enemies/doppelgangerstarlightbilly.webp",
@@ -1501,6 +1519,18 @@
    "source": "zzz-dashboard-next/public/assets/enemies/girtablullustagnantaberrant.webp",
    "method": "copy",
    "bytes": 330138
+  },
+  {
+   "path": "enemies/infernalrevenant.webp",
+   "source": "zzz-dashboard-next/public/assets/enemies/infernalrevenant.webp",
+   "method": "copy",
+   "bytes": 117492
+  },
+  {
+   "path": "enemies/integratedkusarikku.webp",
+   "source": "zzz-dashboard-next/public/assets/enemies/integratedkusarikku.webp",
+   "method": "copy",
+   "bytes": 122250
   },
   {
    "path": "enemies/kusarikku.webp",
@@ -1563,6 +1593,12 @@
    "bytes": 96936
   },
   {
+   "path": "enemies/newbornchain.webp",
+   "source": "zzz-dashboard-next/public/assets/enemies/newbornchain.webp",
+   "method": "copy",
+   "bytes": 133748
+  },
+  {
    "path": "enemies/notoriousdeadendbutcher.webp",
    "source": "zzz-dashboard-next/public/assets/enemies/notoriousdeadendbutcher.webp",
    "method": "copy",
@@ -1615,6 +1651,12 @@
    "source": "zzz-dashboard-next/public/assets/enemies/thracian.webp",
    "method": "copy",
    "bytes": 111720
+  },
+  {
+   "path": "enemies/typhondestroyer.webp",
+   "source": "zzz-dashboard-next/public/assets/enemies/typhondestroyer.webp",
+   "method": "copy",
+   "bytes": 117550
   },
   {
    "path": "enemies/yeshiyuanthethrall.webp",
