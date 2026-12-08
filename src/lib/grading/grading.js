@@ -344,10 +344,23 @@ export function setSheetAccum(pieces, cfg = {}) {
 export function weaponAdvanceAccum(we) {
   const a = { atkPct: 0, hpPct: 0, defPct: 0, amPct: 0, impactPct: 0, erPct: 0 };
   const m = /^(ATK|HP|DEF|Anomaly Mastery|Impact|Energy Regen)\s*\+\s*([\d.]+)%$/.exec(we?.advanced?.label || "");
-  if (!m) return a;
-  const key = { "ATK": "atkPct", "HP": "hpPct", "DEF": "defPct", "Anomaly Mastery": "amPct", "Impact": "impactPct", "Energy Regen": "erPct" }[m[1]];
-  a[key] += parseFloat(m[2]);
+  const KEY = { "ATK": "atkPct", "HP": "hpPct", "DEF": "defPct", "Anomaly Mastery": "amPct", "Impact": "impactPct", "Energy Regen": "erPct" };
+  if (m) a[KEY[m[1]]] += parseFloat(m[2]);
+  // An ALWAYS-ON passive % of a multiplicative stat (Original Transmorpher: "Increases Max HP by 8%")
+  // is on the character screen too and joins the same summed pool: tag it kind:"stat", scope:"sheet",
+  // unit:"%" in the engine's passive list. (Additive sheet passives, e.g. Dragonfire Mirage's CRIT Rate,
+  // stay folded in base like additive advanced stats.)
+  for (const p of (we?.passive || [])) {
+    if (p.kind === "stat" && p.scope === "sheet" && p.unit === "%" && KEY[p.stat]) a[KEY[p.stat]] += p.value;
+  }
   return a;
+}
+
+/** Kit conversions that show on the character screen, from agentOverrides[name].sheetConvert:
+ *  [{ from, to, ratio }] adds ratio × sheet[from] onto sheet[to] (Sunbringer's core: every 1% CRIT DMG
+ *  is +0.35% CRIT Rate). Any constant part of the kit's formula is absorbed by the back-solved base. */
+export function sheetConversions(agent, cfg) {
+  return cfg?.agentOverrides?.[agent?.name]?.sheetConvert || [];
 }
 
 /** Recompute the character-screen (unconditional) sheet from agent.base + current discs, applying the
@@ -380,6 +393,9 @@ export function computeSheet(agent, cfg) {
   };
   if (String(agent.section || "").toUpperCase() === "RUPTURE") {
     sheet["Sheer Force"] = Math.round(0.3 * ATK + 0.1 * HP);
+  }
+  for (const c of sheetConversions(agent, cfg)) {
+    if (sheet[c.from] != null && sheet[c.to] != null) sheet[c.to] = +(sheet[c.to] + c.ratio * sheet[c.from]).toFixed(1);
   }
   return sheet;
 }

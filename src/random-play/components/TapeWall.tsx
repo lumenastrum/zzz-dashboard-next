@@ -66,8 +66,8 @@ export function Tape({ agent: a, open, dim, onSelect, onPlay }: TapeProps) {
   );
 }
 
-/** Two shelves: Anomaly + Attack, then Stun + Support + Rupture (26 tapes fit 1344px with one open). */
-const SHELVES: Section[][] = [["Anomaly", "Attack"], ["Stun", "Support", "Rupture"]];
+/** Two shelves: Anomaly + Attack, then Stun + Support + Rupture + Armorer + Defense (16 + 14 tapes on A.'s wall, 2026-12). */
+const SHELVES: Section[][] = [["Anomaly", "Attack"], ["Stun", "Support", "Rupture", "Armorer", "Defense"]];
 
 export interface TapeWallProps {
   agents: Agent[];

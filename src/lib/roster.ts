@@ -59,6 +59,11 @@ export const ROSTER: RosterEntry[] = [
   { name: "Yixuan", slug: "yixuan", section: "Rupture", attribute: "Auric Ink", mindscape: 1, el: "#e9b560",
     faction: "Yunkui Summit", title: "Grandmaster", voidHunter: true },
   { name: "Yidhari", slug: "yidhari", section: "Rupture", attribute: "Ice", mindscape: 0, el: "#00dada", faction: "Spook Shack" },
+  // — Armorer — (3.4's new specialty: DEF-scaling Sharp DMG)
+  { name: "Sunbringer", slug: "sunbringer", section: "Armorer", attribute: "Genesis Flare", mindscape: 2, el: "#60b0f8",
+    faction: "Roscaelifer", title: "Void Hunter: True Genesis", voidHunter: true }, // M2R1 with Dragonfire Mirage, seeded 2026-12-08 (avatar 1601)
+  // — Defense —
+  { name: "Robin", slug: "robin", section: "Defense", attribute: "Ether", mindscape: 0, el: "#9a4fbb", faction: "Unknown Realm" }, // M0, Original Transmorpher, seeded 2026-12-08 (avatar 1661)
 ];
 
 // Per-profile ownership → which roster slugs appear on a profile's home (and get static agent

@@ -18,6 +18,7 @@ interface Cfg {
   agentOverrides?: Record<string, { targets?: Record<string, { target: number; full: number; cap?: number }> }>;
   setEffects?: Record<string, Record<string, { label: string }[]>>;
   discMains?: Record<string, Record<string, number>>;
+  rollValues?: Record<string, number | string>; // per-roll substat values (plus a _comment string)
 }
 const cfg = GRADING_CONFIG as unknown as Cfg;
 
@@ -121,6 +122,15 @@ function setNote(active: SetActive[]): string {
   return fx?.length ? `${four ? "4pc" : "2pc"}: ${fx.map((e) => e.label).join(" · ")}` : `${pick.set} ${pick.pc}pc (effect text not in the grading config).`;
 }
 
+/** A substat line's total the way the game prints it: rolls × the per-roll value ("9.6%", "38"). The game's own
+ *  "+N" is rolls - 1; the first roll is the line existing at all. Undefined for a stat with no roll value on file. */
+function subValue(stat: string, rolls: number): string | undefined {
+  const per = cfg.rollValues?.[stat];
+  if (typeof per !== "number") return undefined;
+  const v = +(per * rolls).toFixed(1);
+  return /%$|^CRIT /.test(stat) ? `${v}%` : String(v);
+}
+
 function ratingLine(discs: Disc[]): string {
   const weak = discs.filter((d) => ["C", "D", "E"].includes(d.grade)).map((d) => `0${d.slot}`);
   if (!weak.length) return "No weak discs: every scene grades B or better.";
@@ -146,7 +156,7 @@ export function liveDetail(entry: RosterEntry, blob: BlobAgent | undefined): Bui
         return {
           slot: pc.slot as Disc["slot"], set: pc.set, grade: gd ? letter(gd.letter) : ("E" as Grade), pct: gd?.pct ?? 0,
           main: { stat: pc.main.stat, value: fmtVal(pc.main.value) },
-          subs: pc.subs.map((s) => { const g = gd?.subs.find((x) => x.stat === s.stat); return { stat: s.stat, rolls: s.rolls, relevant: !!g?.useful, minor: !!g && !g.useful && !g.dead }; }),
+          subs: pc.subs.map((s) => { const g = gd?.subs.find((x) => x.stat === s.stat); return { stat: s.stat, rolls: s.rolls, relevant: !!g?.useful, minor: !!g && !g.useful && !g.dead, value: subValue(s.stat, s.rolls) }; }),
         };
       })
       .sort((x, y) => x.slot - y.slot);

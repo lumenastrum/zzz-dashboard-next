@@ -32,6 +32,7 @@ const PROP: Record<number, string> = {
 const SUIT: Record<string, string> = {
   "31000": "Woodpecker Electro", "31300": "Freedom Blues", "31600": "Swing Jazz",
   "32600": "Fanged Metal", "32700": "Branch & Blade Song", "33000": "Phaethon's Melody",
+  "34300": "Monument of the Star", "33700": "Bunny in Wonderland",
   "33100": "Yunkui Tales", "33500": "White Water Ballad", "33900": "Wuthering Salon",
   "33200": "King of the Summit", "32800": "Astral Voice", "33300": "Dawn's Bloom", "32200": "Inferno Metal",
   "32900": "Shadow Harmony", "31800": "Chaos Jazz", "33400": "Moonlight Lullaby", "31200": "Shockstar Disco",
@@ -49,6 +50,8 @@ const AVATAR: Record<number, { name: string; slug: string }> = {
   1431: { name: "Ye Shunguang", slug: "yeshunguang" }, // Enka codename "Zhenzhen"
   1561: { name: "Velina", slug: "velina" },            // not in Enka avatars.json yet
   1631: { name: "Severian", slug: "severian" },        // full name "Severian Lowell" (Partner_Name_1631); Cosmea's roster only
+  1601: { name: "Sunbringer", slug: "sunbringer" },   // three forms (Eldreda / Lindverne / Dracaene), one avatar id
+  1661: { name: "Robin", slug: "robin" },             // id from the game's text map (Item_Weapon_S_1661_Name = "Robin's Exclusive W-Engine")
   1641: { name: "Phoenix", slug: "phoenix" },         // codename "Pheony"; id from the game's own text map (Partner_Name_1641)
   1481: { name: "Dialyn", slug: "dialyn" },
   1311: { name: "Astra Yao", slug: "astra" },
@@ -74,6 +77,8 @@ const AVATAR: Record<number, { name: string; slug: string }> = {
 const WENGINE_OVERRIDE: Record<string, string> = {
   velina: "Joyau Doré",
   phoenix: "Plume of Rebirth",
+  sunbringer: "Dragonfire Mirage",
+  robin: "Original Transmorpher", // A-rank 13007; raw Enka pulls carry no name catalog
 };
 
 // stats displayed as a percentage; everything else is a flat integer.
@@ -195,6 +200,13 @@ async function main() {
   }
 
   console.log(`\n${toWrite.length} resolved build(s) ready; ${unresolved.length} unresolved.\n`);
+
+  // --json=<file>: dump the decoded builds (resolved + unresolved) for a seed builder to read.
+  const jsonArg = args.find((a) => a.startsWith("--json="))?.slice("--json=".length);
+  if (jsonArg) {
+    await fs.writeFile(jsonArg, JSON.stringify(decoded.map((d: DecodedAgent) => d.agent), null, 1) + "\n");
+    console.log(`decoded builds → ${jsonArg}\n`);
+  }
 
   if (!write) {
     console.log("DRY RUN — pass --write to merge into Supabase + public/data.json.\n");

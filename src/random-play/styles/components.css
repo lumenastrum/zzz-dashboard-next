@@ -234,15 +234,16 @@
 .rp-disc__subs { margin-top: 12px; border-top: 1px dotted var(--rp-rule); padding-top: 8px; display: flex; flex-direction: column; gap: 3px; }
 .rp-sub { display: flex; justify-content: space-between; align-items: center; height: 22px; font-size: 13px; color: var(--rp-text-3); }
 .rp-sub.is-rel { color: var(--rp-ink); font-weight: 600; }
-.rp-sub__ticks { display: flex; gap: 3px; }
-.rp-sub__ticks i { display: block; width: 7px; height: 14px; border-radius: 1px; background: #B9AD99; }
-.rp-sub.is-rel .rp-sub__ticks i { background: var(--rp-ink); }
-.rp-sub.is-rel .rp-sub__ticks i.is-up { background: var(--rp-accent); }
+/* Upgrades read like the game: a "+N" tag on the line (N = hits that landed, none for +0) and the line's value. */
+.rp-sub__name { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.rp-sub__up { flex: none; font-family: var(--rp-font-mono); font-size: 11px; font-weight: 700; line-height: 1; padding: 2px 5px; border-radius: 4px; background: #B9AD99; color: var(--rp-card); }
+.rp-sub.is-rel .rp-sub__up { background: var(--rp-accent); color: var(--rp-ink); }
+.rp-sub__up.is-zero, .rp-sub.is-rel .rp-sub__up.is-zero, .rp-sub.is-min .rp-sub__up.is-zero { background: transparent; color: var(--rp-text-3); }
+.rp-sub__val { font-family: var(--rp-font-mono); font-size: 12px; font-weight: 700; min-width: 42px; text-align: right; }
 /* is-min: the roll counts toward the grade at a fraction (flat ATK / HP beside its % twin). Ink text at
-   regular weight and half-strength ticks, between the bold is-rel row and the grey dead one. */
+   regular weight and a half-strength +N tag, between the bold is-rel row and the grey dead one. */
 .rp-sub.is-min { color: var(--rp-ink); }
-.rp-sub.is-min .rp-sub__ticks i { background: var(--rp-text-3); }
-.rp-sub.is-min .rp-sub__ticks i.is-up { background: color-mix(in srgb, var(--rp-accent) 55%, var(--rp-paper)); }
+.rp-sub.is-min .rp-sub__up { background: color-mix(in srgb, var(--rp-accent) 55%, var(--rp-paper)); color: var(--rp-ink); }
 .rp-disc__pct { display: flex; align-items: center; gap: 10px; margin-top: 10px; font-family: var(--rp-font-mono); font-size: var(--rp-size-label); font-weight: 700; }
 .rp-disc__bar { flex: 1; height: 6px; background: var(--rp-paper-2); border-radius: 3px; overflow: hidden; }
 .rp-disc__bar > div { height: 100%; background: var(--rp-ink); }
@@ -261,7 +262,7 @@
 .rp-sub.is-min .rp-select--sub { border-color: var(--rp-text-3); }
 .rp-sub.is-edit { gap: 6px; height: 26px; }
 .rp-sub__roll { display: flex; align-items: center; gap: 4px; flex: none; }
-.rp-sub.is-edit .rp-sub__ticks { gap: 2px; min-width: 52px; justify-content: center; }
+.rp-sub.is-edit .rp-sub__up { min-width: 24px; text-align: center; }
 .rp-sub__step { width: 20px; height: 20px; border: 1.5px solid var(--rp-ink); border-radius: 5px; background: var(--rp-card); color: var(--rp-ink); font-family: var(--rp-font-mono); font-weight: 700; font-size: 13px; line-height: 1; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: background var(--rp-dur-quick); }
 .rp-sub__step:hover:not(:disabled) { background: var(--rp-accent); }
 .rp-sub__step:disabled { opacity: .3; cursor: default; }

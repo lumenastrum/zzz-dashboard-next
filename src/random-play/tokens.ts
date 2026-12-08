@@ -8,6 +8,7 @@ export const ELEMENT_COLORS = {
   "Ether": "#E0408F",
   "Wind": "#2DBE8C",
   "Lumiflux": "#A866F2",
+  "Genesis Flare": "#5B8DEF",
   "Honed Edge": "#8E9BA8",
   "Auric Ink": "#C9A13B"
 } as const;

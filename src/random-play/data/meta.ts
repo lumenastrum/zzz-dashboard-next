@@ -10,6 +10,7 @@ export const ICON_ID: Record<string, number> = {
   yixuan: 44, yidhari: 52, yanagi: 31,
   phoenix: 1641, // from 2026-10 the game numbers icons by avatar id
   severian: 1631, // Cosmea's roster only
+  sunbringer: 1601, robin: 1661, // 3.4 patch rip, 2026-12-08
 };
 
 /** Names that don't fit a 70px spine or a squad nameplate. Everything else uses `name`. */
@@ -21,7 +22,7 @@ export const SPINE_NAME: Record<string, string> = {
 /** Agents with a chat-emote sticker in assets/agents/emote/. */
 export const HAS_EMOTE = new Set([
   "burnice", "aria", "velina", "remielledan", "evelyn", "seed", "trigger", "lighter", "dialyn", "nangongyu", "sunna",
-  "phoenix", "severian",
+  "phoenix", "severian", "sunbringer", "robin",
 ]);
 
 /** Bangboo slug → display name. `ultrajet` is the asset slug; the in-game name is Ultra Jake. */

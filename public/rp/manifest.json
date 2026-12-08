@@ -1,6 +1,6 @@
 {
  "generated_by": "scripts/assemble-assets.py",
- "count": 368,
+ "count": 389,
  "files": [
   {
    "path": "agents/circle/alice.webp",
@@ -129,6 +129,12 @@
    "bytes": 6672
   },
   {
+   "path": "agents/circle/robin.webp",
+   "source": "zzz-dashboard-next/public/assets/endgame/robin.webp",
+   "method": "copy",
+   "bytes": 8856
+  },
+  {
    "path": "agents/circle/seed.webp",
    "source": "zzz-dashboard-next/public/assets/endgame/seed.webp",
    "method": "copy",
@@ -151,6 +157,12 @@
    "source": "zzz-dashboard-next/public/assets/endgame/soldier11.webp",
    "method": "copy",
    "bytes": 7420
+  },
+  {
+   "path": "agents/circle/sunbringer.webp",
+   "source": "zzz-dashboard-next/public/assets/endgame/sunbringer.webp",
+   "method": "copy",
+   "bytes": 8112
   },
   {
    "path": "agents/circle/sunna.webp",
@@ -321,6 +333,12 @@
    "bytes": 144322
   },
   {
+   "path": "agents/cover/robin.webp",
+   "source": "zzz-dashboard-next/public/assets/tall/robin.webp",
+   "method": "face at 0.55 → 0.54 of the cover, k=0.8, 1040x1437",
+   "bytes": 206946
+  },
+  {
    "path": "agents/cover/seed.webp",
    "source": "zzz-dashboard-next/public/assets/tall/seed.webp",
    "method": "face at 0.55 → 0.54 of the cover, k=0.8, 1040x1436",
@@ -337,6 +355,12 @@
    "source": "zzz-dashboard-next/public/assets/tall/soldier0anby.webp",
    "method": "face at 0.50 → 0.54 of the cover, k=0.8, 1040x1436",
    "bytes": 172628
+  },
+  {
+   "path": "agents/cover/sunbringer.webp",
+   "source": "zzz-dashboard-next/public/assets/tall/sunbringer.webp",
+   "method": "face at 0.57 → 0.54 of the cover, k=0.8, 1040x1436",
+   "bytes": 208094
   },
   {
    "path": "agents/cover/sunna.webp",
@@ -471,6 +495,12 @@
    "bytes": 10098
   },
   {
+   "path": "agents/emote/robin.webp",
+   "source": "zzz-dashboard-next/public/assets/emotes/robin.webp",
+   "method": "trimmed, ≤300px",
+   "bytes": 10200
+  },
+  {
    "path": "agents/emote/roxy.webp",
    "source": "zzz-asset-rip/tools/newer_out/Sprite/IconEmoji10123.png",
    "method": "IconEmoji10123 (game IconEmoji series) → trimmed, lossless",
@@ -499,6 +529,12 @@
    "source": "zzz-dashboard-next/public/assets/emotes/soukaku.webp",
    "method": "trimmed, ≤300px",
    "bytes": 7296
+  },
+  {
+   "path": "agents/emote/sunbringer.webp",
+   "source": "zzz-dashboard-next/public/assets/emotes/sunbringer.webp",
+   "method": "trimmed, ≤300px",
+   "bytes": 8970
   },
   {
    "path": "agents/emote/sunna.webp",
@@ -615,6 +651,12 @@
    "bytes": 43274
   },
   {
+   "path": "agents/jacket/robin.webp",
+   "source": "zzz-dashboard-next/public/assets/tall/robin.webp",
+   "method": "3:5 crop, face (0.55, 0.15) pinned at (0.5, 0.26), 300x500",
+   "bytes": 43986
+  },
+  {
    "path": "agents/jacket/seed.webp",
    "source": "zzz-dashboard-next/public/assets/tall/seed.webp",
    "method": "3:5 crop, face (0.55, 0.14) pinned at (0.5, 0.26), 300x500",
@@ -631,6 +673,12 @@
    "source": "zzz-dashboard-next/public/assets/tall/soldier0anby.webp",
    "method": "3:5 crop, face (0.50, 0.14) pinned at (0.5, 0.26), 300x500",
    "bytes": 40086
+  },
+  {
+   "path": "agents/jacket/sunbringer.webp",
+   "source": "zzz-dashboard-next/public/assets/tall/sunbringer.webp",
+   "method": "3:5 crop, face (0.57, 0.20) pinned at (0.5, 0.26), 300x500",
+   "bytes": 36718
   },
   {
    "path": "agents/jacket/sunna.webp",
@@ -789,6 +837,12 @@
    "bytes": 10270
   },
   {
+   "path": "agents/rect/robin.webp",
+   "source": "zzz-asset-rip/tools/newer_out/Sprite/IconRoleGeneral1661.png",
+   "method": "IconRoleGeneral1661 → lossless webp",
+   "bytes": 11480
+  },
+  {
    "path": "agents/rect/seed.webp",
    "source": "zzz-asset-rip/tools/art_raw/Sprite/IconRoleGeneral48.png",
    "method": "IconRoleGeneral48 → lossless webp",
@@ -805,6 +859,12 @@
    "source": "zzz-asset-rip/tools/art_raw/Sprite/IconRoleGeneral40.png",
    "method": "IconRoleGeneral40 → lossless webp",
    "bytes": 10424
+  },
+  {
+   "path": "agents/rect/sunbringer.webp",
+   "source": "zzz-asset-rip/tools/newer_out/Sprite/IconRoleGeneral1601.png",
+   "method": "IconRoleGeneral1601 → lossless webp",
+   "bytes": 10300
   },
   {
    "path": "agents/rect/sunna.webp",
@@ -963,6 +1023,12 @@
    "bytes": 75838
   },
   {
+   "path": "agents/squad/robin.webp",
+   "source": "zzz-asset-rip/tools/newer_out/Sprite/IconRoleSelect1661.png",
+   "method": "IconRoleSelect1661 → lossless webp",
+   "bytes": 79200
+  },
+  {
    "path": "agents/squad/seed.webp",
    "source": "zzz-asset-rip/tools/art_raw/Sprite/IconRoleSelect48.png",
    "method": "IconRoleSelect48 → lossless webp",
@@ -979,6 +1045,12 @@
    "source": "zzz-asset-rip/tools/art_raw/Sprite/IconRoleSelect40.png",
    "method": "IconRoleSelect40 → lossless webp",
    "bytes": 74226
+  },
+  {
+   "path": "agents/squad/sunbringer.webp",
+   "source": "zzz-asset-rip/tools/newer_out/Sprite/IconRoleSelect1601.png",
+   "method": "IconRoleSelect1601 → lossless webp",
+   "bytes": 70136
   },
   {
    "path": "agents/squad/sunna.webp",
@@ -1137,6 +1209,12 @@
    "bytes": 176042
   },
   {
+   "path": "agents/tall/robin.webp",
+   "source": "zzz-dashboard-next/public/assets/tall/robin.webp",
+   "method": "copy",
+   "bytes": 333038
+  },
+  {
    "path": "agents/tall/seed.webp",
    "source": "zzz-dashboard-next/public/assets/tall/seed.webp",
    "method": "copy",
@@ -1153,6 +1231,12 @@
    "source": "zzz-dashboard-next/public/assets/tall/soldier0anby.webp",
    "method": "copy",
    "bytes": 308422
+  },
+  {
+   "path": "agents/tall/sunbringer.webp",
+   "source": "zzz-dashboard-next/public/assets/tall/sunbringer.webp",
+   "method": "copy",
+   "bytes": 426094
   },
   {
    "path": "agents/tall/sunna.webp",
@@ -1341,6 +1425,12 @@
    "bytes": 59048
   },
   {
+   "path": "crests/roscaelifer.webp",
+   "source": "zzz-dashboard-next/public/assets/icons/faction_roscaelifer.webp",
+   "method": "copy",
+   "bytes": 13730
+  },
+  {
    "path": "crests/sons_of_calydon.webp",
    "source": "zzz-dashboard-next/public/assets/icons/faction_sons_of_calydon.webp",
    "method": "copy",
@@ -1357,6 +1447,12 @@
    "source": "zzz-dashboard-next/public/assets/icons/faction_stars_of_lyra.webp",
    "method": "copy",
    "bytes": 53680
+  },
+  {
+   "path": "crests/unknown_realm.webp",
+   "source": "zzz-dashboard-next/public/assets/icons/faction_unknown_realm.webp",
+   "method": "copy",
+   "bytes": 11334
   },
   {
    "path": "crests/victoria_housekeeping_co.webp",
@@ -1557,6 +1653,12 @@
    "bytes": 784
   },
   {
+   "path": "icons/element/genesis_flare.webp",
+   "source": "zzz-dashboard-next/public/assets/icons/element_genesis_flare.webp",
+   "method": "copy",
+   "bytes": 5476
+  },
+  {
    "path": "icons/element/honed_edge.webp",
    "source": "zzz-dashboard-next/public/assets/icons/element_honed_edge.webp",
    "method": "copy",
@@ -1599,6 +1701,12 @@
    "bytes": 41016
   },
   {
+   "path": "icons/set/bunny_in_wonderland.webp",
+   "source": "zzz-dashboard-next/public/assets/icons/set_bunny_in_wonderland.webp",
+   "method": "copy",
+   "bytes": 8228
+  },
+  {
    "path": "icons/set/chaos_jazz.webp",
    "source": "zzz-dashboard-next/public/assets/icons/set_chaos_jazz.webp",
    "method": "copy",
@@ -1639,6 +1747,12 @@
    "source": "zzz-dashboard-next/public/assets/icons/set_king_of_the_summit.webp",
    "method": "copy",
    "bytes": 53584
+  },
+  {
+   "path": "icons/set/monument_of_the_star.webp",
+   "source": "zzz-dashboard-next/public/assets/icons/set_monument_of_the_star.webp",
+   "method": "copy",
+   "bytes": 15892
   },
   {
    "path": "icons/set/moonlight_lullaby.webp",
@@ -1729,6 +1843,12 @@
    "source": "zzz-dashboard-next/public/assets/icons/type_anomaly.webp",
    "method": "copy",
    "bytes": 2628
+  },
+  {
+   "path": "icons/specialty/armorer.webp",
+   "source": "zzz-dashboard-next/public/assets/icons/type_armorer.webp",
+   "method": "copy",
+   "bytes": 6462
   },
   {
    "path": "icons/specialty/attack.webp",
@@ -1855,6 +1975,12 @@
    "source": "zzz-dashboard-next/public/assets/icons/wengine_cordis_germina.webp",
    "method": "copy",
    "bytes": 40990
+  },
+  {
+   "path": "icons/wengine/dragonfire_mirage.webp",
+   "source": "zzz-dashboard-next/public/assets/icons/wengine_dragonfire_mirage.webp",
+   "method": "copy",
+   "bytes": 35996
   },
   {
    "path": "icons/wengine/dreamlit_hearth.webp",

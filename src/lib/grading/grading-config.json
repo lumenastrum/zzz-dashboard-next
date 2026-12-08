@@ -36,7 +36,9 @@
     "ANOMALY": "anomaly",
     "STUN": "stun",
     "SUPPORT": "support",
-    "RUPTURE": "attack"
+    "RUPTURE": "attack",
+    "ARMORER": "attack",
+    "DEFENSE": "support"
   },
 
   "_mainStatRule": "GAME RULE for disc main stats: slot 4 can roll Anomaly Proficiency but NEVER Anomaly Mastery; slot 6 can roll Anomaly Mastery but NEVER Anomaly Proficiency; slot 5 rolls neither. So mainStatPoints['4'] must never list Anomaly Mastery, and mainStatPoints['6'] must never list Anomaly Proficiency — those are impossible mains and would grade a build the game can't produce.",
@@ -194,6 +196,20 @@
       "Anomaly Proficiency": { "target": 375, "full": 450 },
       "Anomaly Mastery": { "target": 255, "cap": 255, "full": 260 }
     } },
+    "_sunbringer_note": "Sunbringer (Armorer, Genesis Flare; seeded 2026-12-08 from A.'s screen + Enka showcase). Kit text (game text map, 3.4): every skill multiplier scales off DEF, all her DMG is Sharp DMG, and a CRIT uses the Laceration DMG bonus INSTEAD of CRIT DMG. CRIT Rate past 100% rolls a second Laceration check, so CRIT Rate has no cap. 'For every 1% of initial CRIT DMG, initial CRIT Rate +0.35%' = sheetConvert below: CRIT DMG is only a CRIT Rate feeder (one CD roll 4.8% = 1.68% CR vs a CR roll's 2.4%, hence weight 2.5 against 3.5). ATK does nothing for her (the screen doesn't even list it). Her screen reconciles as 5 base + 14.4 core + 20 Dragonfire Mirage + discs/sets + 0.35 x (CRIT DMG - 50) = 131.16 vs 131.1 shown; the constants live in the back-solved base. Weights and goalposts are CLIO'S READ OF THE KIT, not Prydwen numbers yet: re-check when A. brings a Prydwen sheet.",
+    "Sunbringer": { "archetype": "attack",
+      "weights": { "CRIT Rate": 3.5, "DEF%": 3.0, "CRIT DMG": 2.5, "ATK%": 0, "ATK": 0 },
+      "mainStatPoints": { "4": { "CRIT Rate": 3, "CRIT DMG": 2.5, "DEF%": 2, "ATK%": 1 }, "5": { "Attribute DMG": 3, "DEF%": 2, "ATK%": 1 }, "6": { "DEF%": 3, "ATK%": 1 } },
+      "sheetConvert": [{ "from": "CRIT DMG", "to": "CRIT Rate", "ratio": 0.35 }],
+      "targets": {
+        "DEF": { "target": 2400, "full": 3000 },
+        "CRIT Rate": { "target": 130, "full": 160 },
+        "CRIT DMG": { "target": 80, "full": 120 }
+    } },
+    "_robin_note": "Robin (Defense, Ether; seeded 2026-12-08). Off-field support whose squad DEF buff (Guardian Aria) and shields scale off her initial Max HP, and the DEF buff tops out at 26,000 HP (kit text) = the HP cap. A. sits at 26,897, already past it. HP% everywhere; CRIT only feeds her own small hits.",
+    "Robin": { "archetype": "support", "weights": { "HP%": 3.5, "HP": 1.0, "ATK%": 0.5, "CRIT Rate": 1.0, "CRIT DMG": 1.0, "Anomaly Proficiency": 0 }, "mainStatPoints": { "4": { "HP%": 3 }, "5": { "HP%": 3 }, "6": { "HP%": 3 } }, "targets": {
+      "HP": { "target": 24000, "cap": 26000, "full": 26500 }
+    } },
     "_yanagi_note": "Cosmea's roster. Yanagi is a pure AP-scaling Electric anomaly — Disorder CANNOT crit, so she has NO CRIT mechanic (unlike Miyabi's CRIT->buildup conversion); CRIT is a dead stat and gets no goalpost (the anomaly archetype already zeroes CRIT weight). Slots track the anomaly default (4=AP, 5=Electric DMG/PEN, 6=AM or ATK%). Targets PROPOSED from a WebFetch sweep (Game8 + Prydwen-via-proxy) on the Alice/Jane AP-anomaly scale; the one hard in-game number is the 375 AP Disorder-DMG breakpoint on her signature Timeweaver. ⚠️ Pending A.'s Prydwen cross-check.",
     "Yanagi": { "archetype": "anomaly", "targets": {
       "ATK": { "target": 2800, "full": 3300 },
@@ -294,6 +310,19 @@
         { "label": "+50 Anomaly Proficiency (on entry, 15s, persists off-field)", "kind": "stat", "stat": "Anomaly Proficiency", "value": 50, "unit": "", "scope": "combat", "cond": true },
         { "label": "+15% Attribute Anomaly DMG (Lumiflux equipper only)", "kind": "dmg", "stat": "Anomaly DMG", "value": 15, "unit": "%", "scope": "combat", "cond": true }
       ]
+    },
+    "Monument of the Star": {
+      "_comment": "NEW 3.4 (suit 34300), Sunbringer's set. Text verbatim from the game's text map. The 4pc CRIT Rate is unconditional, so it is on the character screen (sheet).",
+      "2pc": [{ "label": "+16% DEF", "kind": "stat", "stat": "DEF", "value": 16, "unit": "%", "scope": "sheet" }],
+      "4pc": [
+        { "label": "+12% CRIT Rate", "kind": "stat", "stat": "CRIT Rate", "value": 12, "unit": "%", "scope": "sheet" },
+        { "label": "Fire Sharp DMG ignores 20% DEF", "kind": "dmg", "stat": "DEF Ignore", "value": 20, "unit": "%", "scope": "combat" }
+      ]
+    },
+    "Bunny in Wonderland": {
+      "_comment": "Suit 33700, Robin's set. 4pc verbatim from the game's text map (Defense equippers only). The 2pc has no text key of its own; the game files it under 'Bunny in Wonderland - HP' and shares Yunkui Tales' 'HP +10%' line.",
+      "2pc": [{ "label": "+10% HP", "kind": "stat", "stat": "HP", "value": 10, "unit": "%", "scope": "sheet" }],
+      "4pc": [{ "label": "Squad DMG +6%/stk (x3, EX Special or squad Assist, 25s)", "kind": "dmg", "stat": "DMG", "value": 18, "unit": "%", "scope": "combat", "cond": true }]
     },
     "Thorned Rose": {
       "_comment": "NEW 3.1 — DEF-scaling DPS set, no confirmed signature owner (NOT Sigrid's; Game8 pins Ben, Icy Veins bets future Claret Flint). Game8 day-one text.",
@@ -481,6 +510,28 @@
         { "label": "+5 Energy on assist (5s cd)", "kind": "buff", "stat": "Energy", "value": 5, "unit": "", "scope": "combat" },
         { "label": "Squad DMG +10%/stk (x2)", "kind": "dmg", "stat": "DMG", "value": 10, "unit": "%", "scope": "combat", "cond": true }
       ]
+    },
+    "Dragonfire Mirage": {
+      "_comment": "Sunbringer signature, R1 (talent 14160 'Scorching Breath', passive verbatim from the game's text map: Weapon_TalentDes_81416011). Armorer engines carry Base DEF instead of Base ATK. Base DEF 446 + DEF +48% at Lv60 come from Bloxodes' W-Engine list, NOT yet checked against A.'s in-game W-Engine screen. The +20% CRIT Rate is unconditional (on the character screen; her 131.1% only reconciles with it counted), so it is sheet-scope and folded into base like an additive advanced stat.",
+      "base": { "DEF": 446 },
+      "advanced": { "label": "DEF +48%" },
+      "passive": [
+        { "label": "+20% CRIT Rate (always on)", "kind": "stat", "stat": "CRIT Rate", "value": 20, "unit": "%", "scope": "sheet" },
+        { "label": "+20% Fire DMG (EX Special or entering combat, 25s)", "kind": "dmg", "stat": "Fire DMG", "value": 20, "unit": "%", "scope": "combat", "cond": true },
+        { "label": "+10% Fire Sharp DMG (same window)", "kind": "dmg", "stat": "Fire Sharp DMG", "value": 10, "unit": "%", "scope": "combat", "cond": true }
+      ]
+    },
+    "Original Transmorpher": {
+      "_comment": "A-rank Defense engine (A.'s Robin runs it at R5; talent 13007 'Starlight Knight Flying Kick', R1-R5 verbatim from the game's text map). Base ATK 624 / HP +25% at Lv60 (his copy is Lv59, a few ATK short; base absorbs it). 'Increases Max HP by X%' is always on, so it is on the character screen: sheet-scope, summed with the other HP% (weaponAdvanceAccum).",
+      "base": { "ATK": 624 },
+      "advanced": { "label": "HP +25%" },
+      "refines": {
+        "R1": [{ "label": "+8% Max HP (always on)", "kind": "stat", "stat": "HP", "value": 8, "unit": "%", "scope": "sheet" }, { "label": "Impact +10% when attacked (12s)", "kind": "buff", "stat": "Impact", "value": 10, "unit": "%", "scope": "combat", "cond": true }],
+        "R2": [{ "label": "+9% Max HP (always on)", "kind": "stat", "stat": "HP", "value": 9, "unit": "%", "scope": "sheet" }, { "label": "Impact +11.5% when attacked (12s)", "kind": "buff", "stat": "Impact", "value": 11.5, "unit": "%", "scope": "combat", "cond": true }],
+        "R3": [{ "label": "+10% Max HP (always on)", "kind": "stat", "stat": "HP", "value": 10, "unit": "%", "scope": "sheet" }, { "label": "Impact +13% when attacked (12s)", "kind": "buff", "stat": "Impact", "value": 13, "unit": "%", "scope": "combat", "cond": true }],
+        "R4": [{ "label": "+11% Max HP (always on)", "kind": "stat", "stat": "HP", "value": 11, "unit": "%", "scope": "sheet" }, { "label": "Impact +14.5% when attacked (12s)", "kind": "buff", "stat": "Impact", "value": 14.5, "unit": "%", "scope": "combat", "cond": true }],
+        "R5": [{ "label": "+12.5% Max HP (always on)", "kind": "stat", "stat": "HP", "value": 12.5, "unit": "%", "scope": "sheet" }, { "label": "Impact +16% when attacked (12s)", "kind": "buff", "stat": "Impact", "value": 16, "unit": "%", "scope": "combat", "cond": true }]
+      }
     },
     "Plume of Rebirth": {
       "_comment": "Phoenix signature, R1. Anomaly (Fire). Passive 'Hatching Day' verbatim from the game's text map (Weapon_TalentDes_81416411); AP +90 is combat-only (A.'s battle sheet showed +175 = this 90 + Nirvana's 85). Lv60 base/advanced follow the S-rank AM-engine curve (Lv0 48 / 12% on his screen).",

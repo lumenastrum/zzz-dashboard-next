@@ -1,0 +1,242 @@
+{
+ "rank": "S",
+ "level": 60,
+ "faction": "Roscaelifer",
+ "section": "ARMORER",
+ "attribute": "Genesis Flare",
+ "mindscape": "M2",
+ "wengine": {
+  "name": "Dragonfire Mirage",
+  "rank": "S",
+  "refine": "R1"
+ },
+ "relevant": [
+  "DEF",
+  "CRIT Rate",
+  "CRIT DMG"
+ ],
+ "mainStats": [
+  {
+   "stat": "HP",
+   "value": "9,521"
+  },
+  {
+   "stat": "Laceration DMG",
+   "value": "150%"
+  },
+  {
+   "stat": "DEF",
+   "value": "2,364"
+  },
+  {
+   "stat": "Impact",
+   "value": "93"
+  },
+  {
+   "stat": "CRIT Rate",
+   "value": "131.1%"
+  },
+  {
+   "stat": "CRIT DMG",
+   "value": "83.6%"
+  },
+  {
+   "stat": "Anomaly Mastery",
+   "value": "78"
+  },
+  {
+   "stat": "Anomaly Proficiency",
+   "value": "95"
+  },
+  {
+   "stat": "PEN Ratio",
+   "value": "0%"
+  },
+  {
+   "stat": "Automatic Sharpness Accumulation",
+   "value": "1.5"
+  }
+ ],
+ "discs": {
+  "pieces": [
+   {
+    "slot": 1,
+    "set": "Woodpecker Electro",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "HP",
+     "value": 2200
+    },
+    "subs": [
+     {
+      "stat": "DEF%",
+      "rolls": 2
+     },
+     {
+      "stat": "Flat PEN",
+      "rolls": 2
+     },
+     {
+      "stat": "CRIT Rate",
+      "rolls": 3
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 2
+     }
+    ]
+   },
+   {
+    "slot": 2,
+    "set": "Monument of the Star",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "ATK",
+     "value": 316
+    },
+    "subs": [
+     {
+      "stat": "DEF%",
+      "rolls": 2
+     },
+     {
+      "stat": "HP%",
+      "rolls": 2
+     },
+     {
+      "stat": "CRIT Rate",
+      "rolls": 3
+     },
+     {
+      "stat": "ATK%",
+      "rolls": 1
+     }
+    ]
+   },
+   {
+    "slot": 3,
+    "set": "Woodpecker Electro",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "DEF",
+     "value": 184
+    },
+    "subs": [
+     {
+      "stat": "HP",
+      "rolls": 2
+     },
+     {
+      "stat": "CRIT Rate",
+      "rolls": 4
+     },
+     {
+      "stat": "HP%",
+      "rolls": 1
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 2
+     }
+    ]
+   },
+   {
+    "slot": 4,
+    "set": "Monument of the Star",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "CRIT Rate",
+     "value": "24%"
+    },
+    "subs": [
+     {
+      "stat": "DEF",
+      "rolls": 2
+     },
+     {
+      "stat": "DEF%",
+      "rolls": 2
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 2
+     },
+     {
+      "stat": "HP",
+      "rolls": 2
+     }
+    ]
+   },
+   {
+    "slot": 5,
+    "set": "Monument of the Star",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "Fire DMG",
+     "value": "30%"
+    },
+    "subs": [
+     {
+      "stat": "CRIT Rate",
+      "rolls": 2
+     },
+     {
+      "stat": "DEF",
+      "rolls": 1
+     },
+     {
+      "stat": "HP",
+      "rolls": 4
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 1
+     }
+    ]
+   },
+   {
+    "slot": 6,
+    "set": "Monument of the Star",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "DEF%",
+     "value": "48%"
+    },
+    "subs": [
+     {
+      "stat": "CRIT Rate",
+      "rolls": 3
+     },
+     {
+      "stat": "Anomaly Proficiency",
+      "rolls": 2
+     },
+     {
+      "stat": "HP%",
+      "rolls": 1
+     },
+     {
+      "stat": "Flat PEN",
+      "rolls": 2
+     }
+    ]
+   }
+  ]
+ },
+ "base": {
+  "HP": 5736.607,
+  "DEF": 886.628,
+  "CRIT Rate": 21.84,
+  "CRIT DMG": 50,
+  "Anomaly Proficiency": 77,
+  "Anomaly Mastery": 78,
+  "Impact": 93,
+  "PEN Ratio": 0
+ }
+}

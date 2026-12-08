@@ -81,6 +81,11 @@ export const PORTRAIT_FRAMES: Record<string, PortraitFrame> = {
     "left": 62.3,
     "height": 293.7
   },
+  "robin": {
+    "top": -0.0,
+    "left": 65.3,
+    "height": 294.2
+  },
   "seed": {
     "top": -0.0,
     "left": 37.1,
@@ -95,6 +100,11 @@ export const PORTRAIT_FRAMES: Record<string, PortraitFrame> = {
     "top": -0.0,
     "left": 53.8,
     "height": 294.3
+  },
+  "sunbringer": {
+    "top": -0.0,
+    "left": 41.3,
+    "height": 294.2
   },
   "sunna": {
     "top": -0.0,

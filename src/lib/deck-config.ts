@@ -34,6 +34,7 @@ export const ELEMENT_COLOR: Record<string, string> = {
   honed_edge: "#9bb4fb",
   wind: "#95c9ff",
   lumiflux: "#f5aede", // Remielle — pink flux, sampled from the in-game IconLumiflux glyph
+  genesis_flare: "#60b0f8", // Sunbringer — blue flame, sampled from the in-game IconGenesisFlare glyph
 };
 const clampByte = (n: number) => Math.max(0, Math.min(255, Math.round(n)));
 const hexRgb = (h: string) => {
@@ -108,6 +109,7 @@ export interface SetMeta {
 const SET_CATALOG: Record<string, { color: string; blurb: string }> = {
   "Astral Voice": { color: "#b06bff", blurb: "" },
   "Branch & Blade Song": { color: "#9a6bff", blurb: "" },
+  "Bunny in Wonderland": { color: "#4aa3f0", blurb: "HP · Defense" },
   "Chaos Jazz": { color: "#ff7a3d", blurb: "" },
   "Dawn's Bloom": { color: "#ffb43c", blurb: "" },
   "Fanged Metal": { color: "#ff4d52", blurb: "Physical · Anomaly" },
@@ -115,6 +117,7 @@ const SET_CATALOG: Record<string, { color: string; blurb: string }> = {
   "Freedom Blues": { color: "#6aa6ff", blurb: "Anomaly Prof" },
   "Inferno Metal": { color: "#ff6a3d", blurb: "Fire DMG" },
   "King of the Summit": { color: "#6cc6ff", blurb: "" },
+  "Monument of the Star": { color: "#4f74e8", blurb: "DEF · CRIT Rate" },
   "Moonlight Lullaby": { color: "#8aa6ff", blurb: "" },
   "Phaethon's Melody": { color: "#9a6bff", blurb: "Anomaly Prof" },
   "Polar Metal": { color: "#6cc6ff", blurb: "" },

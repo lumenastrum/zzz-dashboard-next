@@ -156,12 +156,14 @@ function SceneCard({ disc: d, reroll, index, editor }: { disc: Disc; reroll: boo
                 {opts(editor.substats, s.stat).map((o) => <option key={o} value={o}>{o}</option>)}
               </select>
             ) : (
-              <span>{s.stat}</span>
+              <span className="rp-sub__name">{s.stat}{s.rolls > 1 && <b className="rp-sub__up">+{s.rolls - 1}</b>}</span>
             )}
+            {/* Upgrades the way the game counts them: "+N" = hits that landed on this line, nothing for a line that never got one. */}
             <span className="rp-sub__roll">
-              {editor && <button type="button" className="rp-sub__step" aria-label={`${s.stat}: remove a roll`} disabled={s.rolls <= 1} onClick={() => editor.onRoll(d.slot, i, -1)}>−</button>}
-              <span className="rp-sub__ticks" title={editor ? `+${s.rolls - 1} upgrades` : undefined}>{Array.from({ length: s.rolls }, (_, k) => <i key={k} className={k ? "is-up" : ""} />)}</span>
-              {editor && <button type="button" className="rp-sub__step" aria-label={`${s.stat}: add a roll`} disabled={s.rolls >= MAX_ROLLS} onClick={() => editor.onRoll(d.slot, i, 1)}>+</button>}
+              {editor && <button type="button" className="rp-sub__step" aria-label={`${s.stat}: remove an upgrade`} disabled={s.rolls <= 1} onClick={() => editor.onRoll(d.slot, i, -1)}>−</button>}
+              {editor && <b className={`rp-sub__up${s.rolls > 1 ? "" : " is-zero"}`} aria-label={`${s.rolls - 1} upgrades`}>+{s.rolls - 1}</b>}
+              {editor && <button type="button" className="rp-sub__step" aria-label={`${s.stat}: add an upgrade`} disabled={s.rolls >= MAX_ROLLS} onClick={() => editor.onRoll(d.slot, i, 1)}>+</button>}
+              {s.value && <span className="rp-sub__val">{s.value}</span>}
             </span>
           </div>
         ))}
@@ -199,7 +201,7 @@ export function ScenesPanel({ agent: a, detail, editor }: { agent: Agent; detail
       {weakest && (
         <div className="rp-note rp-stagger" style={{ marginTop: 18, display: "flex", gap: 10, alignItems: "center", ...delay(480) }}>
           <span className="rp-infobadge" aria-hidden="true">!</span>
-          <span>Bold rows are rolls {a.spine} actually uses. Plain rows count a little, grey rows count for nothing. Orange ticks = upgrade hits. Weakest disc: <b>Scene 0{weakest.slot}, {weakest.grade} · {weakest.pct}%</b>, the best re-roll target.{editor ? " Every pick re-grades the tape on the spot." : ""}</span>
+          <span>Bold rows are rolls {a.spine} actually uses. Plain rows count a little, grey rows count for nothing. +N = upgrades that landed on that line, counted like the game does. Weakest disc: <b>Scene 0{weakest.slot}, {weakest.grade} · {weakest.pct}%</b>, the best re-roll target.{editor ? " Every pick re-grades the tape on the spot." : ""}</span>
         </div>
       )}
     </>

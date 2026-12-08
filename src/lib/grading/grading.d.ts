@@ -101,6 +101,8 @@ export function computeStats(agent: Agent, cfg: GradingConfig, opts?: ComputeSta
 export function discAccum(pieces: unknown[], cfg: GradingConfig): Record<string, number>;
 /** Recompute the character-screen (unconditional) sheet from agent.base + current discs. */
 export function computeSheet(agent: Agent, cfg: GradingConfig): Record<string, number>;
+/** Kit conversions shown on the character screen (agentOverrides[name].sheetConvert), e.g. Sunbringer's CRIT DMG → CRIT Rate. */
+export function sheetConversions(agent: { name?: string }, cfg: GradingConfig): { from: string; to: string; ratio: number }[];
 export function swapDiscSet(
   agent: Agent,
   slot: number,

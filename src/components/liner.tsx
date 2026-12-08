@@ -13,15 +13,15 @@ const AGENTS = [
   "Alice", "Miyabi", "Vivian", "Yuzuha", "Astra", "Nicole", "Zhao", "Ju Fufu", "Norma",
   "Sigrid", "Remielle Dan", "Remielle", "Seed", "Burnice", "Evelyn", "Lighter", "Lucy",
   "Pan Yinhu", "Nangong Yu", "Trigger", "Soldier 0 Anby", "Soldier 0-Anby", "Anby",
-  "Orphie", "Magus", "Lycaon", "Soukaku", "Velina", "Phoenix", "Severian", "Jane Doe", "Jane", "Aria", "Hugo",
+  "Orphie", "Magus", "Lycaon", "Soukaku", "Velina", "Phoenix", "Severian", "Sunbringer", "Robin", "Jane Doe", "Jane", "Aria", "Hugo",
   "Caesar", "Zhu Yuan", "Harumasa", "BanYue", "Ye",
 ];
 const ELEMENTS = [
-  "Physical", "Fire", "Ice", "Electric", "Ether", "Wind", "Frost", "Lumiflux",
+  "Physical", "Fire", "Ice", "Electric", "Ether", "Wind", "Frost", "Lumiflux", "Genesis Flare",
   "Auric Ink", "Honed Edge",
 ];
 const TERMS = [
-  "Stun", "Anomaly", "Attack", "Rupture", "Support", "Defense",
+  "Stun", "Anomaly", "Attack", "Rupture", "Support", "Defense", "Armorer",
   "Disorder", "Vortex", "Sheer Force", "Refringe", "Aftershock", "Sky Knight",
 ];
 

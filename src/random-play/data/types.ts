@@ -2,8 +2,8 @@
 // Supabase blobs or coach-pack JSON directly. Adapters live in derive.ts.
 import type { Element, Grade } from "../tokens";
 
-export type Section = "Anomaly" | "Attack" | "Stun" | "Support" | "Rupture";
-export const SECTIONS: Section[] = ["Anomaly", "Attack", "Stun", "Support", "Rupture"];
+export type Section = "Anomaly" | "Attack" | "Stun" | "Support" | "Rupture" | "Armorer" | "Defense";
+export const SECTIONS: Section[] = ["Anomaly", "Attack", "Stun", "Support", "Rupture", "Armorer", "Defense"];
 
 export interface StatRow { stat: string; value: string }
 
@@ -31,7 +31,9 @@ export interface Agent {
 
 /** `relevant` = a stat the agent builds for (bold). `minor` = counts toward the grade at a fraction
  *  (flat ATK beside ATK%, flat HP on an HP scaler): plain row, not greyed. Neither = worth nothing. */
-export interface DiscSub { stat: string; rolls: number; relevant: boolean; minor?: boolean }
+/** `rolls` counts the line itself (1 = the substat is there, no upgrades); the game shows `rolls - 1` as "+N".
+ *  `value` is the line's total as the game prints it ("9.6%", "38"), when the host can work it out. */
+export interface DiscSub { stat: string; rolls: number; relevant: boolean; minor?: boolean; value?: string }
 export interface Disc {
   slot: 1 | 2 | 3 | 4 | 5 | 6;
   set: string;
