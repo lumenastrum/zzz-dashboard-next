@@ -86,6 +86,9 @@ export const PROFILE_ROSTER: Record<string, string[]> = {
     "nangongyu", "velina", "phoenix",
     // Severian pulled 2026-11-11, no signature. A. doesn't own him, so there is no build to clone.
     "severian",
+    // Sunbringer pulled 2026-12-15 at M0 with her signature (Dragonfire Mirage). Her own discs came
+    // off her Enka showcase the same night, so nothing on her tape is a placeholder.
+    "sunbringer",
   ],
 };
 
