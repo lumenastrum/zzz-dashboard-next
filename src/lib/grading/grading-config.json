@@ -760,6 +760,65 @@
           { "label": "+16% Daze (additional, HP>=75%)", "kind": "buildup", "stat": "Daze", "value": 16, "unit": "%", "scope": "combat", "cond": true }
         ]
       }
+    },
+    "Electro-Lip Gloss": {
+      "_comment": "A-rank Anomaly engine (Cosmea: Phoenix R5; Enka id 13009). Passive 'Kiss of Death', all five ranks verbatim from the game's text map (Weapon_TalentDes_81300901..05): while an enemy on the field has an Attribute Anomaly, ATK +10/11.5/13/14.5/16% and +15/17.5/20/22.5/25% DMG to the target. Base ATK 594 and Anomaly Proficiency +75 at Lv60 are Enka's store values (main 40, secondary 30) scaled like every other A-rank here.",
+      "base": { "ATK": 594 },
+      "advanced": { "label": "Anomaly Prof +75" },
+      "refines": {
+        "R1": [
+          { "label": "+10% ATK (enemy has an Attribute Anomaly)", "kind": "buff", "stat": "ATK", "value": 10, "unit": "%", "scope": "combat", "cond": true },
+          { "label": "+15% DMG to the target (same condition)", "kind": "dmg", "stat": "DMG", "value": 15, "unit": "%", "scope": "combat", "cond": true }
+        ],
+        "R2": [
+          { "label": "+11.5% ATK (enemy has an Attribute Anomaly)", "kind": "buff", "stat": "ATK", "value": 11.5, "unit": "%", "scope": "combat", "cond": true },
+          { "label": "+17.5% DMG to the target (same condition)", "kind": "dmg", "stat": "DMG", "value": 17.5, "unit": "%", "scope": "combat", "cond": true }
+        ],
+        "R3": [
+          { "label": "+13% ATK (enemy has an Attribute Anomaly)", "kind": "buff", "stat": "ATK", "value": 13, "unit": "%", "scope": "combat", "cond": true },
+          { "label": "+20% DMG to the target (same condition)", "kind": "dmg", "stat": "DMG", "value": 20, "unit": "%", "scope": "combat", "cond": true }
+        ],
+        "R4": [
+          { "label": "+14.5% ATK (enemy has an Attribute Anomaly)", "kind": "buff", "stat": "ATK", "value": 14.5, "unit": "%", "scope": "combat", "cond": true },
+          { "label": "+22.5% DMG to the target (same condition)", "kind": "dmg", "stat": "DMG", "value": 22.5, "unit": "%", "scope": "combat", "cond": true }
+        ],
+        "R5": [
+          { "label": "+16% ATK (enemy has an Attribute Anomaly)", "kind": "buff", "stat": "ATK", "value": 16, "unit": "%", "scope": "combat", "cond": true },
+          { "label": "+25% DMG to the target (same condition)", "kind": "dmg", "stat": "DMG", "value": 25, "unit": "%", "scope": "combat", "cond": true }
+        ]
+      }
+    },
+    "Incarcerating Grip": {
+      "_comment": "Severian's signature (Cosmea: R1; Enka id 14163, Item_Weapon_S_1631). Passive 'Evil Caught Within', all five ranks verbatim from the game's text map (Weapon_TalentDes_81416311..15): CRIT Rate +20/23/26/29/32%; a Basic Attack hit gives ATK +10/11.5/13/14.5/16% and ignores 15/17.3/19.5/21.8/24% of the target's Wind RES for 16s. Base ATK 713 and CRIT Rate +24% at Lv60 are Enka's store values (main 48, secondary 960), the same pair as Cordis Germina. The passive CRIT Rate is combat-scope, like Cordis Germina's.",
+      "base": { "ATK": 713 },
+      "advanced": { "label": "CRIT Rate +24%" },
+      "refines": {
+        "R1": [
+          { "label": "CRIT Rate +20%", "kind": "stat", "stat": "CRIT Rate", "value": 20, "unit": "%", "scope": "combat" },
+          { "label": "+10% ATK (Basic Attack hit, 16s)", "kind": "buff", "stat": "ATK", "value": 10, "unit": "%", "scope": "combat", "cond": true },
+          { "label": "Ignores 15% Wind RES (same window)", "kind": "buff", "stat": "Wind RES Ignore", "value": 15, "unit": "%", "scope": "combat", "cond": true }
+        ],
+        "R2": [
+          { "label": "CRIT Rate +23%", "kind": "stat", "stat": "CRIT Rate", "value": 23, "unit": "%", "scope": "combat" },
+          { "label": "+11.5% ATK (Basic Attack hit, 16s)", "kind": "buff", "stat": "ATK", "value": 11.5, "unit": "%", "scope": "combat", "cond": true },
+          { "label": "Ignores 17.3% Wind RES (same window)", "kind": "buff", "stat": "Wind RES Ignore", "value": 17.3, "unit": "%", "scope": "combat", "cond": true }
+        ],
+        "R3": [
+          { "label": "CRIT Rate +26%", "kind": "stat", "stat": "CRIT Rate", "value": 26, "unit": "%", "scope": "combat" },
+          { "label": "+13% ATK (Basic Attack hit, 16s)", "kind": "buff", "stat": "ATK", "value": 13, "unit": "%", "scope": "combat", "cond": true },
+          { "label": "Ignores 19.5% Wind RES (same window)", "kind": "buff", "stat": "Wind RES Ignore", "value": 19.5, "unit": "%", "scope": "combat", "cond": true }
+        ],
+        "R4": [
+          { "label": "CRIT Rate +29%", "kind": "stat", "stat": "CRIT Rate", "value": 29, "unit": "%", "scope": "combat" },
+          { "label": "+14.5% ATK (Basic Attack hit, 16s)", "kind": "buff", "stat": "ATK", "value": 14.5, "unit": "%", "scope": "combat", "cond": true },
+          { "label": "Ignores 21.8% Wind RES (same window)", "kind": "buff", "stat": "Wind RES Ignore", "value": 21.8, "unit": "%", "scope": "combat", "cond": true }
+        ],
+        "R5": [
+          { "label": "CRIT Rate +32%", "kind": "stat", "stat": "CRIT Rate", "value": 32, "unit": "%", "scope": "combat" },
+          { "label": "+16% ATK (Basic Attack hit, 16s)", "kind": "buff", "stat": "ATK", "value": 16, "unit": "%", "scope": "combat", "cond": true },
+          { "label": "Ignores 24% Wind RES (same window)", "kind": "buff", "stat": "Wind RES Ignore", "value": 24, "unit": "%", "scope": "combat", "cond": true }
+        ]
+      }
     }
   }
 }

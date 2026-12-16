@@ -81,6 +81,21 @@ const WENGINE_OVERRIDE: Record<string, string> = {
   robin: "Original Transmorpher", // A-rank 13007; raw Enka pulls carry no name catalog
 };
 
+// W-engine id → name, for raw Enka pulls (no name catalog). Wins over the slug override above, which
+// only knows the SIGNATURE and so mislabels an agent who runs something else (Cosmea's Phoenix on an
+// A-rank read as "Plume of Rebirth"). Names from Enka's store (weapons.json + EN loc), 2026-12-15.
+// The second digit is the rarity: 13xxx = A-rank, 14xxx = S-rank.
+const WENGINE_BY_ID: Record<number, string> = {
+  13006: "Precious Fossilized Core",
+  13007: "Original Transmorpher",
+  13009: "Electro-Lip Gloss",
+  14109: "Hailstorm Shrine",
+  14140: "Practiced Perfection",
+  14146: "Cordis Germina",
+  14160: "Dragonfire Mirage",
+  14163: "Incarcerating Grip",
+};
+
 // stats displayed as a percentage; everything else is a flat integer.
 const PERCENT = new Set([
   "HP%", "ATK%", "DEF%", "CRIT Rate", "CRIT DMG", "PEN Ratio", "Energy Regen", "Impact",
@@ -132,7 +147,7 @@ function decodeAvatar(av: any, c: Record<string, any>): DecodedAgent {
   });
 
   const weapon: string | null =
-    (av.Weapon?.Id ? c[String(av.Weapon.Id)]?.name : null) ?? WENGINE_OVERRIDE[ident?.slug ?? ""] ?? null;
+    (av.Weapon?.Id ? c[String(av.Weapon.Id)]?.name ?? WENGINE_BY_ID[av.Weapon.Id] : null) ?? WENGINE_OVERRIDE[ident?.slug ?? ""] ?? null;
 
   const agent: Agent = {
     name: ident?.name ?? `Unknown ${id}`,
@@ -145,7 +160,8 @@ function decodeAvatar(av: any, c: Record<string, any>): DecodedAgent {
   };
   // Enka `UpgradeLevel` is the 1-indexed W-engine refinement (1=R1 … 5=R5), NOT 0-indexed — do NOT
   // add 1. The old `+ 1` inflated every R1 engine to R2 across the whole roster (fixed 2026-06-21).
-  if (weapon) agent.wengine = { name: weapon, rank: "S", refine: `R${av.Weapon?.UpgradeLevel ?? 1}` };
+  const weaponRank = ({ "2": "B", "3": "A" } as Record<string, string>)[String(av.Weapon?.Id ?? "")[1]] ?? "S";
+  if (weapon) agent.wengine = { name: weapon, rank: weaponRank, refine: `R${av.Weapon?.UpgradeLevel ?? 1}` };
 
   return { id, agent, resolved: Boolean(ident), weapon };
 }

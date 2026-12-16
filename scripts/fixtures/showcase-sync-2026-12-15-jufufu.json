@@ -1,0 +1,233 @@
+{
+ "wengine": {
+  "name": "Precious Fossilized Core",
+  "rank": "A",
+  "refine": "R5"
+ },
+ "discs": {
+  "pieces": [
+   {
+    "slot": 1,
+    "set": "King of the Summit",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "HP",
+     "value": 2200
+    },
+    "subs": [
+     {
+      "stat": "CRIT Rate",
+      "rolls": 2
+     },
+     {
+      "stat": "ATK%",
+      "rolls": 1
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 3
+     },
+     {
+      "stat": "DEF",
+      "rolls": 2
+     }
+    ]
+   },
+   {
+    "slot": 2,
+    "set": "Bloodwing Nocturne",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "ATK",
+     "value": 316
+    },
+    "subs": [
+     {
+      "stat": "ATK%",
+      "rolls": 4
+     },
+     {
+      "stat": "CRIT Rate",
+      "rolls": 1
+     },
+     {
+      "stat": "Flat PEN",
+      "rolls": 2
+     },
+     {
+      "stat": "DEF",
+      "rolls": 1
+     }
+    ]
+   },
+   {
+    "slot": 3,
+    "set": "Bloodwing Nocturne",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "DEF",
+     "value": 184
+    },
+    "subs": [
+     {
+      "stat": "Flat PEN",
+      "rolls": 1
+     },
+     {
+      "stat": "CRIT Rate",
+      "rolls": 3
+     },
+     {
+      "stat": "HP%",
+      "rolls": 2
+     },
+     {
+      "stat": "ATK%",
+      "rolls": 3
+     }
+    ]
+   },
+   {
+    "slot": 4,
+    "set": "Bloodwing Nocturne",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "CRIT Rate",
+     "value": "24%"
+    },
+    "subs": [
+     {
+      "stat": "CRIT DMG",
+      "rolls": 4
+     },
+     {
+      "stat": "DEF",
+      "rolls": 1
+     },
+     {
+      "stat": "Flat PEN",
+      "rolls": 2
+     },
+     {
+      "stat": "HP%",
+      "rolls": 1
+     }
+    ]
+   },
+   {
+    "slot": 5,
+    "set": "Bloodwing Nocturne",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "ATK%",
+     "value": "30%"
+    },
+    "subs": [
+     {
+      "stat": "CRIT Rate",
+      "rolls": 3
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 1
+     },
+     {
+      "stat": "Flat PEN",
+      "rolls": 3
+     },
+     {
+      "stat": "HP%",
+      "rolls": 1
+     }
+    ]
+   },
+   {
+    "slot": 6,
+    "set": "King of the Summit",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "Impact",
+     "value": "18%"
+    },
+    "subs": [
+     {
+      "stat": "ATK%",
+      "rolls": 4
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 1
+     },
+     {
+      "stat": "DEF%",
+      "rolls": 2
+     },
+     {
+      "stat": "HP%",
+      "rolls": 1
+     }
+    ]
+   }
+  ]
+ },
+ "base": {
+  "HP": 8250,
+  "ATK": 1359,
+  "DEF": 597,
+  "Impact": 118,
+  "CRIT Rate": 19.4,
+  "CRIT DMG": 50,
+  "Anomaly Mastery": 93,
+  "Anomaly Proficiency": 96,
+  "PEN Ratio": 0,
+  "Energy Regen": 1.2
+ },
+ "mainStats": [
+  {
+   "stat": "HP",
+   "value": "11,688"
+  },
+  {
+   "stat": "ATK",
+   "value": "2,572"
+  },
+  {
+   "stat": "DEF",
+   "value": "898"
+  },
+  {
+   "stat": "Impact",
+   "value": "157"
+  },
+  {
+   "stat": "CRIT Rate",
+   "value": "65%"
+  },
+  {
+   "stat": "CRIT DMG",
+   "value": "123.2%"
+  },
+  {
+   "stat": "Anomaly Mastery",
+   "value": "93"
+  },
+  {
+   "stat": "Anomaly Proficiency",
+   "value": "96"
+  },
+  {
+   "stat": "PEN Ratio",
+   "value": "0%"
+  },
+  {
+   "stat": "Energy Regen",
+   "value": "1.44"
+  }
+ ]
+}

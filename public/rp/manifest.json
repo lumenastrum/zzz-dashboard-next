@@ -1,6 +1,6 @@
 {
  "generated_by": "scripts/assemble-assets.py",
- "count": 397,
+ "count": 399,
  "files": [
   {
    "path": "agents/circle/alice.webp",
@@ -2037,6 +2037,12 @@
    "bytes": 57080
   },
   {
+   "path": "icons/wengine/electro_lip_gloss.webp",
+   "source": "zzz-dashboard-next/public/assets/icons/wengine_electro_lip_gloss.webp",
+   "method": "copy",
+   "bytes": 28558
+  },
+  {
    "path": "icons/wengine/electrolip_gloss.webp",
    "source": "zzz-dashboard-next/public/assets/icons/wengine_electrolip_gloss.webp",
    "method": "copy",
@@ -2083,6 +2089,12 @@
    "source": "zzz-dashboard-next/public/assets/icons/wengine_hellfire_gears.webp",
    "method": "copy",
    "bytes": 43378
+  },
+  {
+   "path": "icons/wengine/incarcerating_grip.webp",
+   "source": "zzz-dashboard-next/public/assets/icons/wengine_incarcerating_grip.webp",
+   "method": "copy",
+   "bytes": 32292
   },
   {
    "path": "icons/wengine/joyau_dore.webp",

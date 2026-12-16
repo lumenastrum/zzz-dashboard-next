@@ -1,0 +1,233 @@
+{
+ "wengine": {
+  "name": "Incarcerating Grip",
+  "rank": "S",
+  "refine": "R1"
+ },
+ "discs": {
+  "pieces": [
+   {
+    "slot": 1,
+    "set": "Dawn's Bloom",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "HP",
+     "value": 2200
+    },
+    "subs": [
+     {
+      "stat": "HP%",
+      "rolls": 3
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 2
+     },
+     {
+      "stat": "ATK",
+      "rolls": 3
+     },
+     {
+      "stat": "CRIT Rate",
+      "rolls": 1
+     }
+    ]
+   },
+   {
+    "slot": 2,
+    "set": "Puffer Electro",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "ATK",
+     "value": 316
+    },
+    "subs": [
+     {
+      "stat": "HP",
+      "rolls": 2
+     },
+     {
+      "stat": "CRIT Rate",
+      "rolls": 3
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 2
+     },
+     {
+      "stat": "HP%",
+      "rolls": 1
+     }
+    ]
+   },
+   {
+    "slot": 3,
+    "set": "Dawn's Bloom",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "DEF",
+     "value": 184
+    },
+    "subs": [
+     {
+      "stat": "ATK",
+      "rolls": 2
+     },
+     {
+      "stat": "CRIT Rate",
+      "rolls": 1
+     },
+     {
+      "stat": "ATK%",
+      "rolls": 3
+     },
+     {
+      "stat": "Flat PEN",
+      "rolls": 2
+     }
+    ]
+   },
+   {
+    "slot": 4,
+    "set": "Puffer Electro",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "CRIT Rate",
+     "value": "24%"
+    },
+    "subs": [
+     {
+      "stat": "ATK%",
+      "rolls": 2
+     },
+     {
+      "stat": "HP%",
+      "rolls": 2
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 2
+     },
+     {
+      "stat": "Flat PEN",
+      "rolls": 2
+     }
+    ]
+   },
+   {
+    "slot": 5,
+    "set": "Dawn's Bloom",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "PEN Ratio",
+     "value": "24%"
+    },
+    "subs": [
+     {
+      "stat": "ATK%",
+      "rolls": 2
+     },
+     {
+      "stat": "DEF",
+      "rolls": 3
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 1
+     },
+     {
+      "stat": "CRIT Rate",
+      "rolls": 2
+     }
+    ]
+   },
+   {
+    "slot": 6,
+    "set": "Dawn's Bloom",
+    "rank": "S",
+    "level": 15,
+    "main": {
+     "stat": "ATK%",
+     "value": "30%"
+    },
+    "subs": [
+     {
+      "stat": "Anomaly Proficiency",
+      "rolls": 2
+     },
+     {
+      "stat": "CRIT Rate",
+      "rolls": 3
+     },
+     {
+      "stat": "CRIT DMG",
+      "rolls": 1
+     },
+     {
+      "stat": "HP",
+      "rolls": 2
+     }
+    ]
+   }
+  ]
+ },
+ "base": {
+  "HP": 7826,
+  "ATK": 1646,
+  "DEF": 606,
+  "Impact": 94,
+  "CRIT Rate": 29,
+  "CRIT DMG": 78.8,
+  "Anomaly Mastery": 91,
+  "Anomaly Proficiency": 90,
+  "PEN Ratio": 0,
+  "Energy Regen": 1.2
+ },
+ "mainStats": [
+  {
+   "stat": "HP",
+   "value": "11,883"
+  },
+  {
+   "stat": "ATK",
+   "value": "2,896"
+  },
+  {
+   "stat": "DEF",
+   "value": "835"
+  },
+  {
+   "stat": "Impact",
+   "value": "94"
+  },
+  {
+   "stat": "CRIT Rate",
+   "value": "77%"
+  },
+  {
+   "stat": "CRIT DMG",
+   "value": "117.2%"
+  },
+  {
+   "stat": "Anomaly Mastery",
+   "value": "91"
+  },
+  {
+   "stat": "Anomaly Proficiency",
+   "value": "108"
+  },
+  {
+   "stat": "PEN Ratio",
+   "value": "32%"
+  },
+  {
+   "stat": "Energy Regen",
+   "value": "1.2"
+  }
+ ]
+}
